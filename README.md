@@ -7,7 +7,7 @@
 ## 🔗 ลิงก์ Figma
 [ดูโปรเจกต์ Figma ทั้งหมด (คลิกที่นี่)](https://www.figma.com/design/e8DHzqMlE9Hm0SLQBDXWQX/%E0%B9%81%E0%B8%AD%E0%B8%9E%E0%B8%94%E0%B8%B9%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A1%E0%B8%B0?node-id=1-8&t=zj3n5tVrXfoXHj6b-1)
 
-> ⚠️ อย่าลืมแทนที่ลิงก์นี้ด้วยลิงก์ Figma จริงของคุณ!
+
 
 ---
 
